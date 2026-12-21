@@ -12,11 +12,13 @@
 
 [源码与架构](https://github.com/chameleonn4/cordis-code-reviewer) · [实验取舍](https://github.com/chameleonn4/cordis-code-reviewer/blob/main/reports/ablation-history.md)
 
-### LangGraph · 本地项目学习助手
+### lab-study · 读懂 AI 写的代码
 
-一个围绕本地代码库的学习工作台。可以按导览精读源码、追问实现细节，也可以用项目代码做面试演练。回答里的代码依据可以回到原文件核对。
+装进 Claude Code、Codex 和 DeepSeek Harness 的学习插件。先用依赖图和 PageRank 圈出值得学的核心代码，再用费曼学习法出题，检验是否真的学懂。
 
-[项目源码](https://github.com/chameleonn4/langgraph-project-assistant) · [架构说明](https://github.com/chameleonn4/langgraph-project-assistant/blob/main/ARCHITECTURE.md)
+掌握情况跨会话记录，代码改动后会提醒复核；也可以切换成面试官风格，练习讲自己的项目。
+
+[项目源码](https://github.com/chameleonn4/lab-study) · [安装方法](https://github.com/chameleonn4/lab-study#安装)
 
 ## 其他工具
 
