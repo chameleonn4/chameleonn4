@@ -19,18 +19,6 @@
 
 [架构说明](https://github.com/chameleonn4/cordis-code-reviewer/blob/main/docs/architecture.md) · [实验记录与取舍](https://github.com/chameleonn4/cordis-code-reviewer/blob/main/reports/ablation-history.md)
 
-### [DeskLink](https://github.com/chameleonn4/DeskLink) · 2K 120Hz 跨平台远程控制
-
-`Rust` `Flutter` `WebRTC` `DXGI` `NVENC`
-
-用 Windows 笔记本、iPad 或 iPhone 控制自己的 Windows 台式机，免费开源，音视频在自己的设备之间点对点传输。
-
-- 被控端用 Rust 编写，从屏幕采集、硬件编码到 WebRTC 传输，按 2560×1440 @ 120fps 设计。
-- 客户端用一套 Flutter 代码覆盖 Windows、iPadOS 和 iOS，支持声音、剪贴板、文件传输和弱网画质调节。
-- 有图形安装包和增量更新，已发布 22 个版本。
-
-[下载最新版](https://github.com/chameleonn4/DeskLink/releases/latest)
-
 ### [lab-study](https://github.com/IIN-EC-Lab-of-BUPT/lab-study) · 读懂 AI 写的代码
 
 `Python` `MCP` `PageRank`
@@ -45,7 +33,7 @@
 
 ## 更多工具
 
+- [DeskLink](https://github.com/chameleonn4/DeskLink) · 用 Windows 笔记本、iPad 或 iPhone 远程控制自己的 Windows 台式机，按 2K 120Hz 设计。被控端用 Rust，客户端用 Flutter，WebRTC 点对点传输，已发布 22 个版本。
 - [chameleon-ppt-skill](https://github.com/chameleonn4/chameleon-ppt-skill) · 把我做 PPT 的标准和流程写成 Agent Skill：一页一件事，用图说话，说人话。附带 PPTX 检查脚本。
 - [dsh-codex-history](https://github.com/chameleonn4/dsh-codex-history) · 在 DeepSeek Harness 里接着本地 Codex 会话工作。零运行时依赖，已被 DSH 插件市场收录。
 - [lab-weekly-report-skill](https://github.com/chameleonn4/lab-weekly-report-skill) · 从 Agent 聊天记录里核实一周的工作，生成单文件 HTML 周报。
-- [langgraph-project-assistant](https://github.com/chameleonn4/langgraph-project-assistant) · 基于 LangGraph 的代码库问答与学习工作台，带引用审计、混合检索和长期记忆。
